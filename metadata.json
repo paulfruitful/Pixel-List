@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Picture Todo List",
+  "description": "An intelligent to-do list that generates a unique picture for each task using Gemini, turning your daily goals into a visual gallery.",
+  "requestFramePermissions": []
+}
